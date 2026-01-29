@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FA Analysis Agent</title>
+    <!-- Dialogflow Messenger Stylesheet and Script -->
+    <link rel="stylesheet" href="https://www.gstatic.com/dialogflow-console/fast/df-messenger/prod/v1/themes/df-messenger-default.css">
+    <script src="https://www.gstatic.com/dialogflow-console/fast/df-messenger/prod/v1/df-messenger.js"></script>
+</head>
+<body>
+
+    <h1>Flask App for FA Analysis Agent</h1>
+    <p>Your Vertex AI Agent should appear in the bottom-right corner.</p>
+
+    <!-- The df-messenger element for your agent -->
+    <df-messenger
+      project-id="fabot-485608"
+      agent-id="ffeb9d7e-6a12-4c8e-b932-26e9c4b43a12"
+      language-code="en"
+      max-query-length="-1">
+      <df-messenger-chat-bubble
+        chat-title="FA Analysis">
+      </df-messenger-chat-bubble>
+    </df-messenger>
+
+    <!-- Custom styles for the messenger -->
+    <style>
+      df-messenger {
+        z-index: 999;
+        position: fixed;
+        --df-messenger-font-color: #000;
+        --df-messenger-font-family: Google Sans;
+        --df-messenger-chat-background: #f3f6fc;
+        --df-messenger-message-user-background: #d3e3fd;
+        --df-messenger-message-bot-background: #fff;
+        bottom: 16px;
+        right: 16px;
+      }
+    </style>
+
+</body>
+</html>
